@@ -14,6 +14,10 @@ const PRIORITY_WORDS = new Set([
   'man', 'women', 'men', 'bus', 'hotel', 'flight', 'cab', 'rail' , "3", "lite", "12"
 ]);
 
+function getWordWeight(word, index) {
+    // Basic weight: earlier words matter slightly more
+    return Math.max(0.5, 1.0 - (index * 0.1));
+}
 
 function findBestMatch(query, list) {
 
@@ -210,19 +214,10 @@ async function ScrapeGyftr(searchKeyword, fullTargetName) {
 // MaximuizeMoney Scrapping Fucntion
 async function scrapFromMaximizeMoney(searchKeyword, fullTargetName) {
     console.log("[Maximize.money] searching for: ",fullTargetName);
-    let authDataRaw = sessionStorage.getItem('auth-store-maximize-new') || localStorage.getItem('auth-store-maximize-new');
-    let token = null;
-    if (authDataRaw) {
-        const parsedAuth = JSON.parse(authDataRaw);
-        token = parsedAuth.json?.state?.auth_token || parsedAuth.state?.auth_token;
-    }
 
-    if (!token) return null;
-    console.log("This is token: ",token);
     return new Promise((resolve) => {
         chrome.runtime.sendMessage({
             action: "MAXIMIZE_MONEY_GET_PRODUCT_DETAIL",
-            params: { authToken: token }
         }, (response) => {
             if (response && response.success && Array.isArray(response.offers)) {
                 
