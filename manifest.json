@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Gift Card SKU Fetcher",
+  "version": "1.1",
+  "permissions": [
+    "scripting",
+    "tabs", 
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://www.gyftr.com/*",
+    "https://www.woohoo.in/*",
+    "https://api.gyftr.com/gyftrapi/*",
+    "https://*.maximize.money/*",
+    "https://buyhatke.com/*",
+    "https://ext1.buyhatke.com/*",
+    "http://localhost/*" 
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.woohoo.in/*", 
+        "*://www.gyftr.com/*", 
+        "*://www.maximize.money/*"
+      ],
+      "js": [
+        "lib/fuse.basic.min.js", 
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["lib/fuse.basic.min.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
