@@ -32,4 +32,31 @@ app.post('/save-results', (req, res) => {
     res.sendStatus(200);
 });
 
+const callLLM = async (prompt)=>{
+
+    try{
+    const response = await fetch('https://ail.buyhatke.com/api/v1/chat', {
+    method: 'POST',
+    headers: {
+        'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({
+        model: 'openai/gpt-oss-120b',
+        input: prompt,
+        store: false
+    })
+    });
+    const data = await response.json();
+    console.log("Raw LLM Response:", data);
+    const chatMessage = data.output.find(item => item.type === 'message')?.content;
+
+    console.log("AI Response:", chatMessage);
+    }
+    catch(err){
+        console.error("Error calling LLM:", err);
+    }
+}
+
+callLLM("Hello, can you tell me a joke?");
+
 app.listen(3000, () => console.log('🚀 Storage server running on http://localhost:3000'));

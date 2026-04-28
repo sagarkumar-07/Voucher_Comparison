@@ -15,7 +15,8 @@
     "https://*.maximize.money/*",
     "https://buyhatke.com/*",
     "https://ext1.buyhatke.com/*",
-    "http://localhost/*" 
+    "http://localhost/*" ,
+    "https://ail.buyhatke.com/api/v1/chat/*"
   ],
   "background": {
     "service_worker": "background.js",

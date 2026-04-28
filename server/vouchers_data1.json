@@ -1,0 +1,1884 @@
+[
+  {
+    "site": "Flipkart",
+    "timestamp": "2026-04-27T07:36:18.715Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Flipkart",
+        "discount": "1.13",
+        "isOnline": 1,
+        "improved_name": "Flipkart Gift Card Shopping",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-1",
+        "name": "Flipkart E-Gift Voucher",
+        "improved_name": "Flipkart E-Gift Voucher Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "flipkart egift voucher shopping",
+        "sku_id": "B2CEGVFK001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "1.5",
+            "coupon": "WOOHOO"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-0",
+        "name": "Flipkart",
+        "improved_name": "Flipkart Gift Card via GyFTR Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "flipkart gift card via gyftr shopping",
+        "sku_id": "flipkart",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 1.25,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": 1.25,
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": null
+    }
+  },
+  {
+    "site": "Shoppers Stop",
+    "timestamp": "2026-04-27T07:36:29.609Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Shoppers Stop",
+        "discount": "0.00",
+        "isOnline": 1,
+        "improved_name": "Shoppers Stop Gift Card Shopping",
+        "validity": 365,
+        "isOffline": 1
+      },
+      "woohoo": {
+        "id": "woohoo-0",
+        "name": "Shoppers Stop E-Gift Card",
+        "improved_name": "Shoppers Stop E-Gift Card Shopping",
+        "validity": 365,
+        "isOnline": 0,
+        "isOffline": 1,
+        "fuse_name": "shoppers stop egift card shopping",
+        "sku_id": "B2CMGVGBSSP001",
+        "offers": [
+          {
+            "name": "WOOHOO Loyalty Points CCNB",
+            "valueType": "PERCENTAGE",
+            "value": "3.5",
+            "coupon": "WOOHOOLP"
+          },
+          {
+            "name": "WOOHOO UPI Cashback",
+            "valueType": "PERCENTAGE",
+            "value": "5",
+            "coupon": "WOOHOOCB"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-0",
+        "name": "Shoppers Stop",
+        "improved_name": "Shoppers Stop Gift Card Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 1,
+        "sku_id": "shoppers-stop",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Net Banking",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUNB"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "MobiKwik",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "MOBIKWIK"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "Amazon Pay",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "AMAZONPAY"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "WALLET3.O"
+          },
+          {
+            "name": "Payzapp",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYZAPP"
+          }
+        ]
+      },
+      "maximize": {
+        "id": "maximize-0",
+        "name": "Shoppers Stop",
+        "improved_name": "Shoppers Stop Gift Card Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 1,
+        "sku_id": 724,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "site": "Lenskart",
+    "timestamp": "2026-04-27T07:36:39.725Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Lenskart",
+        "discount": "5.88",
+        "isOnline": 1,
+        "improved_name": "Lenskart E-Gift Card Shopping",
+        "validity": 365,
+        "isOffline": 1
+      },
+      "woohoo": null,
+      "gyftr": {
+        "id": "gyftr-0",
+        "name": "LENSKART",
+        "improved_name": "Lenskart Gift Card Eyewear Rewards",
+        "validity": 365,
+        "isOnline": 0,
+        "isOffline": 1,
+        "fuse_name": "lenskart gift card eyewear rewards",
+        "sku_id": "lenskart",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": 8,
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Net Banking",
+            "valueType": "PERCENTAGE",
+            "value": 8,
+            "coupon": "PAYUNB"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": 8,
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "MobiKwik",
+            "valueType": "PERCENTAGE",
+            "value": 8,
+            "coupon": "MOBIKWIK"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "Amazon Pay",
+            "valueType": "PERCENTAGE",
+            "value": 8,
+            "coupon": "AMAZONPAY"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": {
+        "id": "maximize-0",
+        "name": "Lenskart",
+        "improved_name": "Lenskart E-Gift Card Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 1,
+        "fuse_name": "lenskart egift card shopping",
+        "sku_id": 66,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "site": "Amazon Pay",
+    "timestamp": "2026-04-27T07:36:57.975Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Amazon Pay",
+        "discount": "0.88",
+        "isOnline": 1,
+        "improved_name": "Amazon Pay Gift Card",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-0",
+        "name": "Amazon Pay E-Gift Card",
+        "improved_name": "Amazon Pay E-Gift Card",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "amazon pay egift card",
+        "sku_id": "B2CMGCGBAMZN001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "0.5",
+            "coupon": "WOOHOO"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-0",
+        "name": "Amazon",
+        "improved_name": "Amazon Pay Gift Card",
+        "validity": 365,
+        "isOnline": 0,
+        "isOffline": 0,
+        "sku_id": "amazon",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": null
+    }
+  },
+  {
+    "site": "Amazon Fresh B2B2C",
+    "timestamp": "2026-04-27T07:37:23.797Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Amazon Fresh B2B2C",
+        "discount": "1.68",
+        "isOnline": 1,
+        "improved_name": "Amazon Fresh Grocery Voucher",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-4",
+        "name": "Amazon Fresh Voucher",
+        "improved_name": "Amazon Fresh Grocery Voucher",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": "B2CEGCGBAMZFV001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "1",
+            "coupon": "WOOHOO"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-2",
+        "name": "Amazon Fresh",
+        "improved_name": "Amazon Fresh Grocery Voucher",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": "amazon-fresh",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 1.5,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": null
+    }
+  },
+  {
+    "site": "Amazon Shopping Woohoo",
+    "timestamp": "2026-04-27T07:37:43.448Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Amazon Shopping Woohoo",
+        "discount": "1.18",
+        "isOnline": 1,
+        "improved_name": "Amazon Shopping Voucher Rewards",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-1",
+        "name": "Amazon Shopping Voucher",
+        "improved_name": "Amazon Shopping Voucher Rewards",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": "B2CEGCGBAMZSV00102",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "1.75",
+            "coupon": "WOOHOO"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-1",
+        "name": "Amazon Shopping Voucher",
+        "improved_name": "Amazon Shopping Voucher Rewards",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": "amazon-shopping-voucher",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": "0",
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": null
+    }
+  },
+  {
+    "site": "Amazon Prime Shopping Edition",
+    "timestamp": "2026-04-27T07:38:09.418Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Amazon Prime Shopping Edition",
+        "discount": "11.63",
+        "isOnline": 1,
+        "improved_name": "Amazon Prime Shopping Edition Voucher Shopping",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-5",
+        "name": "Amazon Prime Shopping Edition",
+        "improved_name": "Amazon Prime Shopping Edition Voucher Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": "B2CEGCGBAPVB2C001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "10",
+            "coupon": "WOOHOO"
+          },
+          {
+            "name": "WOOHOOCCNB1",
+            "valueType": "PERCENTAGE",
+            "value": "10",
+            "coupon": "WOOHOOCCNB"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-3",
+        "name": "Amazon Prime Membership",
+        "improved_name": "Amazon Prime Membership Voucher Subscription",
+        "validity": 365,
+        "isOnline": 0,
+        "isOffline": 0,
+        "fuse_name": "amazon prime membership voucher subscription",
+        "sku_id": "amazon-prime-membership",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Net Banking",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "PAYUNB"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": {
+        "id": "maximize-0",
+        "name": "Amazon Prime Membership",
+        "improved_name": "Amazon Prime Membership Voucher Subscription",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "amazon prime membership voucher subscription",
+        "sku_id": 489,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 15,
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "site": "Amazon Prime Lite Edition",
+    "timestamp": "2026-04-27T07:38:36.065Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Amazon Prime Lite Edition",
+        "discount": "14.13",
+        "isOnline": 1,
+        "improved_name": "Amazon Prime Lite Edition Membership",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-6",
+        "name": "Amazon Prime Lite Edition",
+        "improved_name": "Amazon Prime Lite Edition Membership",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": "B2CEGCGBPVL001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "10",
+            "coupon": "WOOHOO"
+          },
+          {
+            "name": "WOOHOOCCNB1",
+            "valueType": "PERCENTAGE",
+            "value": "10",
+            "coupon": "WOOHOOCCNB"
+          }
+        ]
+      },
+      "gyftr": null,
+      "maximize": null
+    }
+  },
+  {
+    "site": "Amazon Prime 12 months",
+    "timestamp": "2026-04-27T07:39:01.618Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Amazon Prime 12 months",
+        "discount": "10.00",
+        "isOnline": 1,
+        "improved_name": "Amazon Prime Voucher Membership",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-2",
+        "name": "Amazon Prime Voucher-12 Months Plan",
+        "improved_name": "Amazon Prime 12-Month Voucher Membership",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "amazon prime 12month voucher membership",
+        "sku_id": "B2CEGCGBAMZPV001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "10",
+            "coupon": "WOOHOO"
+          },
+          {
+            "name": "WOOHOOCCNB1",
+            "valueType": "PERCENTAGE",
+            "value": "10",
+            "coupon": "WOOHOOCCNB"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-3",
+        "name": "Amazon Prime Membership",
+        "improved_name": "Amazon Prime Voucher Membership",
+        "validity": 365,
+        "isOnline": 0,
+        "isOffline": 0,
+        "sku_id": "amazon-prime-membership",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Net Banking",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "PAYUNB"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": {
+        "id": "maximize-0",
+        "name": "Amazon Prime Membership",
+        "improved_name": "Amazon Prime Voucher Membership",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": 489,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 15,
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "site": "Croma",
+    "timestamp": "2026-04-27T07:39:15.441Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Croma",
+        "discount": "1.38",
+        "isOnline": 1,
+        "improved_name": "Croma Electronic Gift Voucher Shopping",
+        "validity": 365,
+        "isOffline": 1
+      },
+      "woohoo": {
+        "id": "woohoo-0",
+        "name": "Croma E-Gift Card",
+        "improved_name": "Croma E-Gift Card Electronics Rewards",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 1,
+        "fuse_name": "croma egift card electronics rewards",
+        "sku_id": "B2CMGCGBCRM001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "2",
+            "coupon": "WOOHOO"
+          }
+        ]
+      },
+      "gyftr": null,
+      "maximize": null
+    }
+  },
+  {
+    "site": "Myntra",
+    "timestamp": "2026-04-27T07:39:25.885Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Myntra",
+        "discount": "2.00",
+        "isOnline": 1,
+        "improved_name": "Myntra Gift Card Shopping",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-0",
+        "name": "Myntra E-Gift Card",
+        "improved_name": "Myntra E-Gift Card Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "myntra egift card shopping",
+        "sku_id": "B2CEGCGBMYTRAP003",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "4.5",
+            "coupon": "WOOHOO"
+          },
+          {
+            "name": "WOOHOOCCNB1",
+            "valueType": "PERCENTAGE",
+            "value": "2",
+            "coupon": "WOOHOOCCNB"
+          },
+          {
+            "name": "WOOHOO DC Discount",
+            "valueType": "PERCENTAGE",
+            "value": "2",
+            "coupon": "WOOHOODC"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-0",
+        "name": "Myntra",
+        "improved_name": "Myntra Gift Card Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": "myntra",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": 2,
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Net Banking",
+            "valueType": "PERCENTAGE",
+            "value": 2,
+            "coupon": "PAYUNB"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": 2,
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 2,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": 2,
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": null
+    }
+  },
+  {
+    "site": "Pepperfry",
+    "timestamp": "2026-04-27T07:39:37.153Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Pepperfry",
+        "discount": "6.13",
+        "isOnline": 1,
+        "improved_name": "Pepperfry Gift Card Shopping",
+        "validity": 365,
+        "isOffline": 1
+      },
+      "woohoo": {
+        "id": "woohoo-0",
+        "name": "Pepperfry E-Gift Card",
+        "improved_name": "Pepperfry E-Gift Card Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "pepperfry egift card shopping",
+        "sku_id": "B2CEGCGBPPFCORPS001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "6",
+            "coupon": "WOOHOO"
+          },
+          {
+            "name": "WOOHOOCCNB1",
+            "valueType": "PERCENTAGE",
+            "value": "5",
+            "coupon": "WOOHOOCCNB"
+          }
+        ]
+      },
+      "gyftr": null,
+      "maximize": {
+        "id": "maximize-0",
+        "name": "Pepperfry",
+        "improved_name": "Pepperfry Discounted Gift Card Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "pepperfry discounted gift card shopping",
+        "sku_id": 661,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 6.25,
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "site": "BlueStone Gold",
+    "timestamp": "2026-04-27T07:39:42.782Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "BlueStone Gold",
+        "discount": "1.17",
+        "isOnline": 1,
+        "improved_name": "BlueStone Gold Jewellery Gift Card Shopping",
+        "validity": 180,
+        "isOffline": 1
+      },
+      "woohoo": null,
+      "gyftr": null,
+      "maximize": null
+    }
+  },
+  {
+    "site": "BlueStone Diamond",
+    "timestamp": "2026-04-27T07:39:47.503Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "BlueStone Diamond",
+        "discount": "2.87",
+        "isOnline": 1,
+        "improved_name": "BlueStone Diamond Jewellery Gift Card Shopping",
+        "validity": 180,
+        "isOffline": 1
+      },
+      "woohoo": null,
+      "gyftr": null,
+      "maximize": null
+    }
+  },
+  {
+    "site": "Bluestone Gemstone Studded",
+    "timestamp": "2026-04-27T07:39:52.917Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Bluestone Gemstone Studded",
+        "discount": "2.87",
+        "isOnline": 1,
+        "improved_name": "Bluestone Gemstone Studded Gift Card Shopping",
+        "validity": 180,
+        "isOffline": 1
+      },
+      "woohoo": null,
+      "gyftr": null,
+      "maximize": null
+    }
+  },
+  {
+    "site": "Crossword",
+    "timestamp": "2026-04-27T07:40:06.743Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Crossword",
+        "discount": "4.88",
+        "isOnline": 1,
+        "improved_name": "Crossword E-Gift Card Shopping",
+        "validity": 365,
+        "isOffline": 1
+      },
+      "woohoo": {
+        "id": "woohoo-0",
+        "name": "Crossword E-Gift Card",
+        "improved_name": "Crossword E-Gift Card Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 1,
+        "fuse_name": "crossword egift card shopping",
+        "sku_id": "B2CMGCGBCW001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "8",
+            "coupon": "WOOHOO"
+          },
+          {
+            "name": "WOOHOOCCNB1",
+            "valueType": "PERCENTAGE",
+            "value": "6",
+            "coupon": "WOOHOOCCNB"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-0",
+        "name": "Crossword",
+        "improved_name": "Crossword Gift Card Online",
+        "validity": 365,
+        "isOnline": 0,
+        "isOffline": 0,
+        "fuse_name": "crossword gift card online",
+        "sku_id": "crossword",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": 7,
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Net Banking",
+            "valueType": "PERCENTAGE",
+            "value": 7,
+            "coupon": "PAYUNB"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": 7,
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "MobiKwik",
+            "valueType": "PERCENTAGE",
+            "value": 7,
+            "coupon": "MOBIKWIK"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 8,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "Amazon Pay",
+            "valueType": "PERCENTAGE",
+            "value": 7,
+            "coupon": "AMAZONPAY"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": 8,
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": {
+        "id": "maximize-0",
+        "name": "Crossword",
+        "improved_name": "Crossword Gift Card Online",
+        "validity": 180,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "crossword gift card online",
+        "sku_id": 895,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 8.25,
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "site": "Chumbak",
+    "timestamp": "2026-04-27T07:40:23.335Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Chumbak",
+        "discount": "13.13",
+        "isOnline": 0,
+        "improved_name": "Chumbak Physical Gift Card Offline",
+        "validity": 365,
+        "isOffline": 1
+      },
+      "woohoo": null,
+      "gyftr": null,
+      "maximize": null
+    }
+  },
+  {
+    "site": "HealthKart",
+    "timestamp": "2026-04-27T07:40:39.884Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "HealthKart",
+        "discount": "12.13",
+        "isOnline": 1,
+        "improved_name": "HealthKart HK Cash Voucher Rewards",
+        "validity": 180,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-0",
+        "name": "Healthkart E-Gift  Card",
+        "improved_name": "Healthkart E-Gift Card Wellness Rewards",
+        "validity": 270,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "healthkart egift card wellness rewards",
+        "sku_id": "B2CEGVGBHKE001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "12",
+            "coupon": "WOOHOO"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-0",
+        "name": "HealthKart",
+        "improved_name": "HealthKart GyFTR E‑Gift Voucher Shopping",
+        "validity": 365,
+        "isOnline": 0,
+        "isOffline": 1,
+        "fuse_name": "healthkart gyftr egift voucher shopping",
+        "sku_id": "healthkart",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Net Banking",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "PAYUNB"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "MobiKwik",
+            "valueType": "PERCENTAGE",
+            "value": 10,
+            "coupon": "MOBIKWIK"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 12,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": 12,
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": {
+        "id": "maximize-0",
+        "name": "HealthKart",
+        "improved_name": "HealthKart Gift Voucher HK Cash Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 1,
+        "fuse_name": "healthkart gift voucher hk cash shopping",
+        "sku_id": 524,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 12,
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "site": "MakeMyTrip",
+    "timestamp": "2026-04-27T07:41:15.251Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "MakeMyTrip",
+        "discount": "6.39",
+        "isOnline": 1,
+        "improved_name": "MakeMyTrip Gift Card Travel",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-1",
+        "name": "MakeMyTrip E-Gift Card",
+        "improved_name": "MakeMyTrip E-Gift Card Travel",
+        "validity": 365,
+        "isOnline": 0,
+        "isOffline": 0,
+        "fuse_name": "makemytrip egift card travel",
+        "sku_id": "B2CGPAYMGCGBMMT001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "7",
+            "coupon": "WOOHOO"
+          },
+          {
+            "name": "WOOHOOCCNB1",
+            "valueType": "PERCENTAGE",
+            "value": "5",
+            "coupon": "WOOHOOCCNB"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-0",
+        "name": "MakeMyTrip e-Pay",
+        "improved_name": "MakeMyTrip e-Pay Gift Card Travel",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "makemytrip epay gift card travel",
+        "sku_id": "makemytrip-e-pay",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": 4,
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": 4,
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "MobiKwik",
+            "valueType": "PERCENTAGE",
+            "value": 4,
+            "coupon": "MOBIKWIK"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 7.5,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "Amazon Pay",
+            "valueType": "PERCENTAGE",
+            "value": 4,
+            "coupon": "AMAZONPAY"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": 7.5,
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": {
+        "id": "maximize-0",
+        "name": "MakeMyTrip",
+        "improved_name": "MakeMyTrip Gift Card Travel",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": 153,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 6.5,
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "site": "MakeMyTrip Bus",
+    "timestamp": "2026-04-27T07:41:44.446Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "MakeMyTrip Bus",
+        "discount": "7.77",
+        "isOnline": 1,
+        "improved_name": "MakeMyTrip Bus Gift Card Travel",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-2",
+        "name": "MakeMyTrip Bus Card",
+        "improved_name": "MakeMyTrip Bus Gift Card Travel",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": "B2CEGCGBMMTB001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "8",
+            "coupon": "WOOHOO"
+          }
+        ]
+      },
+      "gyftr": null,
+      "maximize": null
+    }
+  },
+  {
+    "site": "MakeMyTrip Rail",
+    "timestamp": "2026-04-27T07:42:28.674Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "MakeMyTrip Rail",
+        "discount": "3.99",
+        "isOnline": 1,
+        "improved_name": "MakeMyTrip Rail Gift Card",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-3",
+        "name": "MakeMyTrip Rail Card",
+        "improved_name": "MakeMyTrip Rail Gift Card",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": "B2CEGCGBMMTR002",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "4",
+            "coupon": "WOOHOO"
+          },
+          {
+            "name": "WOOHOOCCNB1",
+            "valueType": "PERCENTAGE",
+            "value": "3",
+            "coupon": "WOOHOOCCNB"
+          }
+        ]
+      },
+      "gyftr": null,
+      "maximize": null
+    }
+  },
+  {
+    "site": "MakeMyTrip Cab",
+    "timestamp": "2026-04-27T07:43:11.991Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "MakeMyTrip Cab",
+        "discount": "7.55",
+        "isOnline": 1,
+        "improved_name": "MakeMyTrip Cab Gift Card Travel",
+        "validity": 365,
+        "isOffline": 1
+      },
+      "woohoo": {
+        "id": "woohoo-7",
+        "name": "MakeMyTrip Cab E-Gift Card",
+        "improved_name": "MakeMyTrip Cab E-Gift Card Travel",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "makemytrip cab egift card travel",
+        "sku_id": "B2CEGCGBMMTCA001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "8",
+            "coupon": "WOOHOO"
+          }
+        ]
+      },
+      "gyftr": null,
+      "maximize": null
+    }
+  },
+  {
+    "site": "MMT Hotel",
+    "timestamp": "2026-04-27T07:43:39.028Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "MMT Hotel",
+        "discount": "11.21",
+        "isOnline": 1,
+        "improved_name": "MakeMyTrip Hotel Gift Card Shopping",
+        "validity": 90,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-5",
+        "name": "MakeMyTrip Hotel E-Gift Card - Get Extra",
+        "improved_name": "MakeMyTrip Hotel E‑Gift Card Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "makemytrip hotel egift card shopping",
+        "sku_id": "B2CEGCGBMMTH001",
+        "offers": [
+          {
+            "name": "MMT Hotel Cashback Reward UPI",
+            "valueType": "PERCENTAGE",
+            "value": "14",
+            "coupon": "NONE"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-2",
+        "name": "MakeMyTrip Hotel e-Pay",
+        "improved_name": "MakeMyTrip Hotel e‑Pay Gift Card Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "makemytrip hotel epay gift card shopping",
+        "sku_id": "makemytrip-hotel-e-pay",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": 12.5,
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Net Banking",
+            "valueType": "PERCENTAGE",
+            "value": 12.5,
+            "coupon": "PAYUNB"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": 12.5,
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "MobiKwik",
+            "valueType": "PERCENTAGE",
+            "value": 12.5,
+            "coupon": "MOBIKWIK"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 14.5,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "Amazon Pay",
+            "valueType": "PERCENTAGE",
+            "value": 12.5,
+            "coupon": "AMAZONPAY"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": 14.5,
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": {
+        "id": "maximize-3",
+        "name": "MakeMyTrip Hotel E Pay",
+        "improved_name": "MakeMyTrip Hotel e‑Pay Gift Card Shopping",
+        "validity": 180,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "makemytrip hotel epay gift card shopping",
+        "sku_id": 208,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 12,
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "site": "MMT Holidays",
+    "timestamp": "2026-04-27T07:44:10.822Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "MMT Holidays",
+        "discount": "11.21",
+        "isOnline": 1,
+        "improved_name": "MMT Holidays Gift Card Travel",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": null,
+      "gyftr": null,
+      "maximize": null
+    }
+  },
+  {
+    "site": "MakeMyTrip CORP",
+    "timestamp": "2026-04-27T07:44:41.625Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "MakeMyTrip CORP",
+        "discount": "5.84",
+        "isOnline": 1,
+        "improved_name": "MakeMyTrip Gift Card Travel",
+        "validity": 365,
+        "isOffline": 1
+      },
+      "woohoo": {
+        "id": "woohoo-0",
+        "name": "MakeMyTrip Holiday E-Gift Card",
+        "improved_name": "MakeMyTrip Holiday Gift Card Travel",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 1,
+        "fuse_name": "makemytrip holiday gift card travel",
+        "sku_id": "B2CEGCGBMMTHOL001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "13.1",
+            "coupon": "WOOHOO"
+          },
+          {
+            "name": "WOOHOOCCNB1",
+            "valueType": "PERCENTAGE",
+            "value": "11",
+            "coupon": "WOOHOOCCNB"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-1",
+        "name": "MakeMyTrip Holiday e-Pay",
+        "improved_name": "MakeMyTrip Holiday e-Pay Gift Card Travel",
+        "validity": 180,
+        "isOnline": 1,
+        "isOffline": 1,
+        "fuse_name": "makemytrip holiday epay gift card travel",
+        "sku_id": "makemytrip-holiday-e-pay",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": 11.5,
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Net Banking",
+            "valueType": "PERCENTAGE",
+            "value": 11.5,
+            "coupon": "PAYUNB"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": 11.5,
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "MobiKwik",
+            "valueType": "PERCENTAGE",
+            "value": 11.5,
+            "coupon": "MOBIKWIK"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 13.5,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "Amazon Pay",
+            "valueType": "PERCENTAGE",
+            "value": 11.5,
+            "coupon": "AMAZONPAY"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": 13.5,
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": {
+        "id": "maximize-0",
+        "name": "MakeMyTrip",
+        "improved_name": "MakeMyTrip General Gift Card Travel",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "makemytrip general gift card travel",
+        "sku_id": 153,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 6.5,
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "site": "Cleartrip",
+    "timestamp": "2026-04-27T07:45:01.295Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Cleartrip",
+        "discount": "5.71",
+        "isOnline": 1,
+        "improved_name": "Cleartrip Gift Card Travel",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-0",
+        "name": "Cleartrip E-Gift Card",
+        "improved_name": "Cleartrip E-Gift Card Travel",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "cleartrip egift card travel",
+        "sku_id": "B2CEGCGBCLRTP001",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "6.5",
+            "coupon": "WOOHOO"
+          },
+          {
+            "name": "WOOHOOCCNB1",
+            "valueType": "PERCENTAGE",
+            "value": "5",
+            "coupon": "WOOHOOCCNB"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-1",
+        "name": "Cleartrip",
+        "improved_name": "Cleartrip Gift Card Travel",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": "cleartrip-generic",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": 4,
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Net Banking",
+            "valueType": "PERCENTAGE",
+            "value": 4,
+            "coupon": "PAYUNB"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": 4,
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 6.5,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": 5.5,
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": {
+        "id": "maximize-1",
+        "name": "Cleartrip Hotels",
+        "improved_name": "Cleartrip Hotel E-Gift Card Travel",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "cleartrip hotel egift card travel",
+        "sku_id": 612,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 17.5,
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "site": "Cleartrip Hotels",
+    "timestamp": "2026-04-27T07:45:18.062Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Cleartrip Hotels",
+        "discount": "17.64",
+        "isOnline": 1,
+        "improved_name": "Cleartrip Hotel Gift Card",
+        "validity": 365,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-1",
+        "name": "Cleartrip Hotel E-Gift Card",
+        "improved_name": "Cleartrip Hotel E-Gift Card",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "cleartrip hotel egift card",
+        "sku_id": "B2CEGCGBCLPTP002",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "16",
+            "coupon": "WOOHOO"
+          },
+          {
+            "name": "WOOHOOCCNB1",
+            "valueType": "PERCENTAGE",
+            "value": "14",
+            "coupon": "WOOHOOCCNB"
+          },
+          {
+            "name": "WOOHOO DC Discount",
+            "valueType": "PERCENTAGE",
+            "value": "14",
+            "coupon": "WOOHOODC"
+          }
+        ]
+      },
+      "gyftr": {
+        "id": "gyftr-0",
+        "name": "Cleartrip Hotel",
+        "improved_name": "Cleartrip Hotel Gift Voucher",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "cleartrip hotel gift voucher",
+        "sku_id": "cleartrip-hotel",
+        "offers": [
+          {
+            "name": "Credit Card",
+            "valueType": "PERCENTAGE",
+            "value": 15,
+            "coupon": "PAYUCC"
+          },
+          {
+            "name": "Net Banking",
+            "valueType": "PERCENTAGE",
+            "value": 15,
+            "coupon": "PAYUNB"
+          },
+          {
+            "name": "Debit Card",
+            "valueType": "PERCENTAGE",
+            "value": 15,
+            "coupon": "PAYUDC"
+          },
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 17,
+            "coupon": "PAYUUPI"
+          },
+          {
+            "name": "e-Pay",
+            "valueType": "PERCENTAGE",
+            "value": 16,
+            "coupon": "WALLET3.O"
+          }
+        ]
+      },
+      "maximize": {
+        "id": "maximize-1",
+        "name": "Cleartrip Hotels",
+        "improved_name": "Cleartrip Hotel Gift Card",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "sku_id": 612,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 17.5,
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "site": "Urban Ladder",
+    "timestamp": "2026-04-27T07:45:36.080Z",
+    "vouchers": {
+      "buyHatke": {
+        "id": "buyhatke-0",
+        "name": "Urban Ladder",
+        "discount": "8.00",
+        "isOnline": 1,
+        "improved_name": "Urban Ladder Gift Card Shopping",
+        "validity": 180,
+        "isOffline": 0
+      },
+      "woohoo": {
+        "id": "woohoo-0",
+        "name": "Urban Ladder E-Gift Card",
+        "improved_name": "Urban Ladder Furniture E-Gift Card Shopping",
+        "validity": 365,
+        "isOnline": 1,
+        "isOffline": 0,
+        "fuse_name": "urban ladder furniture egift card shopping",
+        "sku_id": "B2CEGCGBUL002",
+        "offers": [
+          {
+            "name": "WOOHOO UPI Discount",
+            "valueType": "PERCENTAGE",
+            "value": "6",
+            "coupon": "WOOHOO"
+          },
+          {
+            "name": "WOOHOOCCNB1",
+            "valueType": "PERCENTAGE",
+            "value": "4",
+            "coupon": "WOOHOOCCNB"
+          }
+        ]
+      },
+      "gyftr": null,
+      "maximize": {
+        "id": "maximize-0",
+        "name": "Urban Ladder",
+        "improved_name": "Urban Ladder Furniture Gift Card Shopping",
+        "validity": 180,
+        "isOnline": 0,
+        "isOffline": 0,
+        "fuse_name": "urban ladder furniture gift card shopping",
+        "sku_id": 995,
+        "offers": [
+          {
+            "name": "UPI",
+            "valueType": "PERCENTAGE",
+            "value": 5.25,
+            "coupon": "EZBZ3"
+          }
+        ]
+      }
+    }
+  }
+]
