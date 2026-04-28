@@ -1,8 +1,6 @@
 /data
 /temp.js
 /server/node_modules
-/server/vouchers_data.json
-/server/Voucher_Comparison.xlsx
 /server/pack
 /server/package-lock.json
 /TempData
